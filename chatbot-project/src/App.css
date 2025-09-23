@@ -1,0 +1,86 @@
+ .send-button {
+  background-color: green;
+  color: white;
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.chat-input {
+  flex: 1; /* input takes full remaining space */
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.chat-input-container {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.app-container {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  height: 90vh; /* full-height app */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Chat messages container */
+.chat-messages-container {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto; /* scroll when messages overflow */
+  background-color: #f9f9f9;
+}
+
+/* Message alignment */
+.chat-msg-user,
+.chat-msg-robot {
+  display: flex;
+  align-items: flex-end;
+  margin: 8px 0;
+}
+
+.chat-msg-user {
+  justify-content: flex-end;
+}
+
+.chat-msg-robot {
+  justify-content: flex-start;
+}
+
+/* Chat bubbles */
+.chat-msg-text {
+  max-width: 60%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.chat-msg-user .chat-msg-text {
+  background-color: #dcf8c6; /* WhatsApp green */
+  margin-right: 10px;
+}
+
+.chat-msg-robot .chat-msg-text {
+  background-color: #e5e5ea; /* iMessage grey */
+  margin-left: 10px;
+}
+
+/* Profile images */
+.chat-msg-user img,
+.chat-msg-robot img {
+  border-radius: 50%;
+}
